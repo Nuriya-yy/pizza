@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Son Yaz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="left-content">
+                <h1>Son Yaz</h1>
+                <img src="image_pizza/pizza2.png" class="rotating-pizza">
+            </div>
+        </div>
+        
+        <div class="right-section">
+            <h2>Регистрация</h2>
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label>ФИО:</label>
+                    <input type="text" id="fullname" required placeholder="Иванов Иван Иванович">
+                </div>
+                
+                <div class="form-group">
+                    <label>Телефон:</label>
+                    <input type="tel" id="phone" required placeholder="+7 (999) 123-45-67">
+                </div>
+                
+                <div class="form-group">
+                    <label>Город:</label>
+                    <input type="text" id="city" required placeholder="Москва">
+                </div>
+                
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+            
+            <div id="registeredUsers">
+                <h3>Зарегистрированные пользователи:</h3>
+                <ul id="usersList"></ul>
+            </div>
+        </div>
+    </div>
+    <div class="right-section">
+    <h2>Меню</h2>
+    
+    <div class="tabs">
+        <button class="tab-btn active" data-tab="pizzas"> Пиццы</button>
+        <button class="tab-btn" data-tab="drinks"> Напитки</button>
+        <button class="tab-btn" data-tab="desserts"> Десерты</button>
+    </div>
+
+    <div id="pizzas" class="tab-content active">
+        <div class="pizza-grid">
+            <div class="pizza-card">
+                <img src="image_pizza/pizza3.png" class="img-pizza1">
+                <h3 class="pizza-title">Сырная</h3>
+                <div class="pizza-controls">
+                    <select class="pizza-size">
+                        <option value="маленькая">Маленькая (300₽)</option>
+                        <option value="средняя" selected>Средняя (500₽)</option>
+                        <option value="большая">Большая (700₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="pizza"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="image_pizza/pizza4.png" class="img-pizza1">
+                <h3 class="pizza-title">Гавайская</h3>
+                <div class="pizza-controls">
+                    <select class="pizza-size">
+                        <option value="маленькая">Маленькая (350₽)</option>
+                        <option value="средняя" selected>Средняя (550₽)</option>
+                        <option value="большая">Большая (750₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="pizza"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="image_pizza/pizza5.png" class="img-pizza1">
+                <h3 class="pizza-title">Мясная</h3>
+                <div class="pizza-controls">
+                    <select class="pizza-size">
+                        <option value="маленькая">Маленькая (320₽)</option>
+                        <option value="средняя" selected>Средняя (520₽)</option>
+                        <option value="большая">Большая (720₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="pizza"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="image_pizza/pizza6.png" class="img-pizza1">
+                <h3 class="pizza-title">Куринная</h3>
+                <div class="pizza-controls">
+                    <select class="pizza-size">
+                        <option value="маленькая">Маленькая (400₽)</option>
+                        <option value="средняя" selected>Средняя (600₽)</option>
+                        <option value="большая">Большая (800₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="pizza"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="image_pizza/pizza7.png" class="img-pizza1">
+                <h3 class="pizza-title">Барбекю</h3>
+                <div class="pizza-controls">
+                    <select class="pizza-size">
+                        <option value="маленькая">Маленькая (380₽)</option>
+                        <option value="средняя" selected>Средняя (580₽)</option>
+                        <option value="большая">Большая (780₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="pizza"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="image_pizza/pizza8.png" class="img-pizza1">
+                <h3 class="pizza-title">Вегетарианская</h3>
+                <div class="pizza-controls">
+                    <select class="pizza-size">
+                        <option value="маленькая">Маленькая (300₽)</option>
+                        <option value="средняя" selected>Средняя (500₽)</option>
+                        <option value="большая">Большая (700₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="pizza"> В корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="drinks" class="tab-content">
+        <div class="items-grid">
+            <div class="item-card">
+                <img src="image_pizza/kola.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Cola'">
+                <h3 class="item-title">Кока-кола</h3>
+                <div class="item-controls">
+                    <select class="item-size">
+                        <option value="0.33">0.33л (120₽)</option>
+                        <option value="0.5" selected>0.5л (180₽)</option>
+                        <option value="1">1л (250₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="drink"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <img src="image_pizza/7up1.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Sprite'">
+                <h3 class="item-title">7Up</h3>
+                <div class="item-controls">
+                    <select class="item-size">
+                        <option value="0.33">0.33л (120₽)</option>
+                        <option value="0.5" selected>0.5л (180₽)</option>
+                        <option value="1">1л (250₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="drink"> В корзину</button>
+                </div>
+            </div>
+
+             <div class="item-card">
+                <img src="image_pizza/chay.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Sprite'">
+                <h3 class="item-title">Чай</h3>
+                <div class="item-controls">
+                    <select class="item-size">
+                        <option value="0.33">0.33л (120₽)</option>
+                        <option value="0.5" selected>0.5л (180₽)</option>
+                        <option value="1">1л (250₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="drink"> В корзину</button>
+                </div>
+            </div>
+             <div class="item-card">
+                <img src="image_pizza/voda.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Sprite'">
+                <h3 class="item-title">Вода - Святой источник</h3>
+                <div class="item-controls">
+                    <select class="item-size">
+                        <option value="0.33">0.33л (120₽)</option>
+                        <option value="0.5" selected>0.5л (180₽)</option>
+                        <option value="1">1л (250₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="drink"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <img src="image_pizza/fanta.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Fanta'">
+                <h3 class="item-title">Fanta</h3>
+                <div class="item-controls">
+                    <select class="item-size">
+                        <option value="0.33">0.33л (120₽)</option>
+                        <option value="0.5" selected>0.5л (180₽)</option>
+                        <option value="1">1л (250₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="drink"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <img src="image_pizza/lipton.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Lemonade'">
+                <h3 class="item-title">Lipton</h3>
+                <div class="item-controls">
+                    <select class="item-size">
+                        <option value="0.33">0.33л (100₽)</option>
+                        <option value="0.5" selected>0.5л (150₽)</option>
+                        <option value="1">1л (220₽)</option>
+                    </select>
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="drink"> В корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="desserts" class="tab-content">
+        <div class="items-grid">
+            <div class="item-card">
+                <img src="image_pizza/moti.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Cheesecake'">
+                <h3 class="item-title">Моти</h3>
+                <div class="item-controls">
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="dessert"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <img src="image_pizza/pech.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Brownie'">
+                <h3 class="item-title">Печенье</h3>
+                <div class="item-controls">
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="dessert"> В корзину</button>
+                </div>
+            </div>
+
+            <div class="item-card">
+                <img src="image_pizza/pir.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Tiramisu'">
+                <h3 class="item-title">Пироженное</h3>
+                <div class="item-controls">
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="dessert"> В корзину</button>
+                </div>
+            </div>
+                <div class="item-card">
+                <img src="image_pizza/pir2.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Tiramisu'">
+                <h3 class="item-title">Фисташковый рай</h3>
+                <div class="item-controls">
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="dessert"> В корзину</button>
+                </div>
+            </div>
+            <div class="item-card">
+                <img src="image_pizza/tortе.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Ice+Cream'">
+                <h3 class="item-title">Торт</h3>
+                <div class="item-controls">
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="dessert"> В корзину</button>
+                </div>
+            </div>
+             <div class="item-card">
+                <img src="image_pizza/ddу.png" class="item-img" onerror="this.src='https://via.placeholder.com/150?text=Ice+Cream'">
+                <h3 class="item-title">Чизкейк</h3>
+                <div class="item-controls">
+                    <div class="counter">
+                        <button class="counter-minus">-</button>
+                        <span class="counter-value">1</span>
+                        <button class="counter-plus">+</button>
+                    </div>
+                    <button class="add-to-cart" data-type="dessert"> В корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-section">
+        <h3> Корзина</h3>
+        <ul id="cartItems"></ul>
+        <p class="cart-total">Итого: 0₽</p>
+        <button id="clearCart">Очистить корзину</button>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
